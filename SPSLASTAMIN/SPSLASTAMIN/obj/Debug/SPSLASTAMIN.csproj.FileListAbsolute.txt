@@ -1,0 +1,11 @@
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\obj\Debug\SPSLASTAMIN.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\obj\Debug\SPSLASTAMIN.Form1.resources
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\obj\Debug\SPSLASTAMIN.Properties.Resources.resources
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\obj\Debug\SPSLASTAMIN.csproj.GenerateResource.cache
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\obj\Debug\SPSLASTAMIN.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\bin\Debug\SPSLASTAMIN.exe.config
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\bin\Debug\SPSLASTAMIN.exe
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\bin\Debug\SPSLASTAMIN.pdb
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\obj\Debug\SPSLASTAMIN.exe
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\obj\Debug\SPSLASTAMIN.pdb
+C:\Users\ASUS\Desktop\visual studio\SPSLASTAMIN\SPSLASTAMIN\obj\Debug\SPSLASTAMIN.exe.config
